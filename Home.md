@@ -42,7 +42,7 @@ KeepKey is based upon [meteor-application-template-react](https://ics-software-e
 
 ## Initialization
 
-The [config](https://github.com/cl-uh-b/cl-uh-b/tree/master/config) directory is intended to hold settings files.  The repository contains one file: [config/settings.development.json](https://github.com/ScuffedGang/KeepKey/blob/main/config/settings.development.json).
+The [config](https://github.com/ScuffedGang/KeepKey/tree/main/config) directory is intended to hold settings files.  The repository contains one file: [config/settings.development.json](https://github.com/ScuffedGang/KeepKey/blob/main/config/settings.development.json).
 
 This file contains default definitions for Profiles and Clubs.
 
