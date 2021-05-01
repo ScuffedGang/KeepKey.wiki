@@ -58,4 +58,4 @@ All developers are current ICS students at the University of Hawaii at Manoa and
 
 ## License and Disclaimer
 See [LICENSE](https://github.com/ScuffedGang/KeepKey/blob/main/LICENSE)
-See [DISCLAIMER.md](https://github.com/ScuffedGang/KeepKey/blob/main/DISCLAIMER.md)
+and [DISCLAIMER.md](https://github.com/ScuffedGang/KeepKey/blob/main/DISCLAIMER.md)
