@@ -1,8 +1,9 @@
 ## Table of Contents
 * [Overview](#overview)
 * [User Guide](#user-guide)
-* [Developer Guide](#developer-guide)
-* [The Developers](#the-developers)
+* [Contact Us](#contact-us)
+* [Releases](#releases)
+* [License and Disclaimer](#license-and-disclaimer)
 
 ## Overview
 ![Landing](https://github.com/ScuffedGang/KeepKey/blob/main/wiki/landing.png)
@@ -24,6 +25,12 @@ If you have not created an account yet, you can click on "Sign Up" following the
 By clicking on your name on the right of the navigation bar, you can access your profile page.
 ![Profile](https://github.com/ScuffedGang/KeepKey/blob/main/wiki/profile.png)
 
+Click the "Edit" button to edit your account.
+![Edit Profile](https://github.com/ScuffedGang/KeepKey/blob/main/wiki/profile-edit.png)
+
+If you want to delete your account and everything associated with it, click delete and you should see
+![Delete Profile](https://github.com/ScuffedGang/KeepKey/blob/main/wiki/profile-delete.png)
+
 ### [My Keys]
 After signing in, you can click on "My Keys" on the navigation bar to view the credentials you have saved.
 ![My Keys](https://github.com/ScuffedGang/KeepKey/blob/main/wiki/my-keys.png)
@@ -33,66 +40,22 @@ To view your credentials and information related to it, click on the information
 
 ### [Add Keys]
 To add a key, you can click on "Add Key" in the "My Keys" page.
-![Add Keys](https://github.com.ScuffedGang/KeepKey/blob/main/wiki/add-key.png)
+![Add Keys](https://github.com/ScuffedGang/KeepKey/blob/main/wiki/add-key.png)
 
 ### [Edit Keys]
 To edit a key, you can click on edit icon on the card of the credential you want to edit.
 ![Edit Keys](https://github.com/ScuffedGang/KeepKey/blob/main/wiki/edit-key.png)
 
-## Developer Guide
-This section provides information of interest to Meteor developers wishing to use this code base as a basis for their own development tasks.
-
-### Installation
-
-First, [install Meteor](https://www.meteor.com/install).
-
-Second, visit the [KeepKey Application Repo](https://github.com/ScuffedGang/KeepKey), and fork the repo or download the ZIP file.
-
-Third, cd into the KeepKey/app directory and install libraries with:
-
-```
-meteor npm install
-```
-
-Fourth, run the system with:
-
-```
-meteor npm run start
-```
-
-If all goes well, the application will appear at [http://localhost:3000](http://localhost:3000).
-
-### Application Design
-
-KeepKey is based upon [meteor-application-template-react](https://ics-software-engineering.github.io/meteor-application-template-react/) and [meteor-example-form-react](https://ics-software-engineering.github.io/meteor-example-form-react/). Please use the videos and documentation at those sites to better acquaint yourself with the basic application design and form processing in KeepKey.
-
-## Initialization
-
-The [config](https://github.com/ScuffedGang/KeepKey/tree/main/config) directory is intended to hold settings files.  The repository contains one file: [config/settings.development.json](https://github.com/ScuffedGang/KeepKey/blob/main/config/settings.development.json).
-
-This file contains default definitions for Profiles.
-
-## Quality Assurance
-
-### ESLint
-KeepKey includes a [.eslintrc](https://github.com/bowfolios/bowfolios/blob/master/app/.eslintrc) file to define the coding style adhered to in this application. You can invoke ESLint from the command line as follows:
-
-```
-meteor npm run lint
-```
-
-ESLint should run without generating any errors.
-
-It's significantly easier to do development with ESLint integrated directly into your IDE (such as IntelliJ).
-
-### Further Enhancements
-* UI Changes and Enhancements to make it more user friendly and attractive
-
-## The Developers
+## Contact Us
 All developers are current ICS students at the University of Hawaii at Manoa and have their foundation built from courses taken here.
-* Bailey Borengasser (baileykb) 
-* Michael Johnson (mj66)
-* Kevin Nguyen (nk279)
-* Nathan Zenger (nzenger)
+* Bailey Borengasser (baileykb@hawaii.edu) 
+* Michael Johnson (mj66@hawaii.edu)
+* Kevin Nguyen (nk279@hawaii.edu)
+* Nathan Zenger (nzenger@hawaii.edu)
 
+## Releases
+* [v1.0.0 Initial Production Ready Release](https://github.com/ScuffedGang/KeepKey/releases/tag/v1.0.0)
 
+## License and Disclaimer
+See [LICENSE](https://github.com/ScuffedGang/KeepKey/blob/main/LICENSE)
+See [DISCLAIMER.md](https://github.com/ScuffedGang/KeepKey/blob/main/DISCLAIMER.md)
